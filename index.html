@@ -1,3 +1,275 @@
-N��y���j,���z{\jYej�E�W�����X�{X���n��b��ˉ�گ/�z������*&���.)�N�%���n����kjg���,������~��{
-+��^�Ȩ�����bo�r�'�����r�)�׎��z�i�"���)zyڙ���֬~�b��ˉ�گ/�z������*&���.)�N�%���n����kjg���,������~��{
-+��^�Ȩ�����bo�r�'�����r�)�ם6�z)z|��
+<!doctype html>
+<html lang="ru">
+<head>
+<meta name="robots" content="noindex,nofollow">
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<title>MATRIX — студия современного танца в Камне-на-Оби</title>
+<meta name="description" content="Современные танцы для детей и подростков от 8 лет в Камне-на-Оби. Выберите группу, посмотрите расписание и запишитесь на первое занятие в MATRIX.">
+<meta name="theme-color" content="#130f0d">
+<link rel="icon" href="img/logo.jpg">
+<link rel="preload" href="font/dance.woff" as="font" type="font/woff" crossorigin>
+<link rel="preload" href="font/Oswald_700Bold.ttf" as="font" type="font/ttf" crossorigin>
+<link rel="preload" href="img/winter.webp" as="image" fetchpriority="high">
+<link rel="stylesheet" href="style.css">
+<script defer src="app.js?v=telegram-vazhen1999-2"></script>
+</head>
+<body id="top">
+<svg xmlns="http://www.w3.org/2000/svg" class="icons" aria-hidden="true">
+<symbol id="pin" viewBox="0 0 24 24"><path d="M20 10c0 5-8 12-8 12S4 15 4 10a8 8 0 0 1 16 0Z"/><circle cx="12" cy="10" r="2.7"/></symbol>
+<symbol id="cal" viewBox="0 0 24 24"><rect x="3" y="5" width="18" height="16" rx="2"/><path d="M7.5 2v6m9-6v6M3 11h18M8 15h1m3 0h1"/></symbol>
+<symbol id="call" viewBox="0 0 24 24"><path d="M8 3H4Q2 3 3 8c2 7 6 11 13 13q5 1 5-1v-4l-5-2-2 2c-3-1-5-3-6-6l2-2Z"/></symbol>
+<symbol id="close" viewBox="0 0 24 24"><path d="m5 5 14 14m0-14L5 19"/></symbol>
+<symbol id="tg" viewBox="0 0 24 24"><path stroke="none" fill="currentColor" d="M21.87 3.4c-.5-.4-1.6-.06-2.67.36L2.79 10.1c-1.32.52-1.35 1.25-.27 1.6l4.3 1.35 10.23-6.44c.48-.3.92-.12.56.2l-8.3 7.5-.31 4.3a1 1 0 0 0 .82-.4l2.1-2.04 4.58 3.4c1 .55 1.72.27 1.98-.95L22 5c.14-.73.16-1.32-.13-1.6Z"/></symbol>
+<symbol id="copy" viewBox="0 0 24 24"><rect x="8" y="8" width="13" height="13" rx="2"/><path d="M15 5V4c0-1-.8-1.8-2-1.8H4c-1 0-2 1-2 2v9.4q0 2 2 2h1"/></symbol>
+</svg>
+<canvas id="weather" aria-hidden="true"></canvas>
+<header>
+ <div class="wrap bar">
+  <a class="brand" href="#top" aria-label="MATRIX Dance Studio — главная"><svg aria-hidden="true" viewBox="26 47 126 83" xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink">
+   <defs><mask id="ink-top" maskUnits="userSpaceOnUse" x="0" y="0" width="180" height="180" style="mask-type:luminance">
+    <image xlink:href="img/logo.jpg" x="0" y="0" width="180" height="180" style="filter:contrast(1.5)"/>
+   </mask></defs>
+   <rect x="0" y="0" width="180" height="180" fill="currentColor" mask="url(#ink-top)"/>
+  </svg></a>
+  <a class="city" href="#contacts"><svg><use href="#pin"/></svg>Камень-на-Оби</a>
+  <nav id="menu"><a href="#about">О студии</a><a href="#schedule">Расписание</a><a href="#teacher">Педагог</a><a class="guide-nav" href="#questions">Перед первым занятием</a><a href="#contacts">Контакты</a></nav>
+  <button id="snow" aria-label="Снег" aria-pressed="true" title="Выключить снег" hidden>
+   <svg viewBox="0 0 32 32" aria-hidden="true"><g id="arm"><path d="M16 1.5V30.5M11.5 4.5 16 9l4.5-4.5m-9 23L16 23l4.5 4.5"/></g><use href="#arm" transform="rotate(60 16 16)"/><use href="#arm" transform="rotate(120 16 16)"/></svg>
+  </button>
+  <a class="phone" aria-label="Позвонить в MATRIX, +7 933 932-59-20" href="tel:+79339325920"><svg><use href="#call"/></svg>+7 933 932-59-20</a>
+  <button class="btn red small" data-book>Записаться</button>
+  <button class="burger" aria-controls="menu" aria-label="Меню" aria-expanded="false"><span></span><span></span></button>
+ </div>
+</header>
+<main>
+<section class="hero">
+ <img class="night" src="img/winter.webp" width="1774" height="887" fetchpriority="high" alt="">
+ <div class="wrap intro">
+  <div class="kicker">Студия современного танца</div>
+  <h1><span class="dance-word">Танцуй</span> <img src="img/paint.webp" alt="в MATRIX" width="1450" height="483" fetchpriority="high">
+  </h1>
+  <p>Хип-хоп и афро для ребят от&nbsp;8&nbsp;лет.<br>Можно начать с&nbsp;нуля.</p>
+  <div class="actions">
+   <button class="btn ticket" data-book>Записаться<span><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M3 12h17m-7-7 7 7-7 7"/></svg></span></button>
+   <a class="btn calendar" href="#schedule"><svg aria-hidden="true"><use href="#cal"/></svg>Расписание</a>
+  </div>
+ </div>
+</section>
+<section class="dark" id="about" aria-labelledby="crew-title">
+ <div class="wrap split block">
+  <figure>
+   <button class="team-shot" aria-label="Увеличить фото команды MATRIX" aria-haspopup="dialog" aria-controls="photo">
+    <img src="img/team.jpg" width="1280" height="853" alt="Ребята из разных групп MATRIX на сцене под конфетти">
+    <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 9V4h5m6 0h5v5m0 6v5h-5m-6 0H4v-5"/></svg>
+   </button>
+   <svg class="gold-clip" aria-hidden="true" viewBox="0 0 28 76">
+    <defs><linearGradient id="wire"><stop stop-color="#b57723"/><stop offset=".22" stop-color="#ffeabb"/><stop offset=".52" stop-color="#c88a37"/><stop offset=".85" stop-color="#ffedb2"/><stop offset="1" stop-color="#ba832d"/></linearGradient></defs>
+    <path d="M25 42V14a11 11 0 0 0-22 0v48a8 8 0 0 0 16 0V22a5 5 0 0 0-10 0v27" stroke="url(#wire)" stroke-width="3.6"/>
+   </svg>
+   <button type="button" class="crew-charm" aria-label="Качнуть кеды">
+    <img src="img/charm.webp" width="310" height="458" alt="" draggable="false">
+    <i></i><i></i><i></i>
+   </button>
+   <figcaption>Это мы! <svg viewBox="0 0 52 45" aria-hidden="true"><path d="M24 39C-17 5 13 -6 23 17C32 -8 65 2 24 39L17 44M24 36C9 25 1 12 9 7M25 16C35 0 49 2 44 17"/></svg></figcaption>
+  </figure>
+  <div class="story">
+   <h2 id="crew-title"><span class="snow-left">Команда</span> <span class="snow-right">MATRIX<svg viewBox="0 0 207 19" aria-hidden="true" preserveAspectRatio="none"><path d="M1 16Q79 -5 206 4Q112 7 29 18Q40 14 51 12L1 18Z"/><path d="M16 18Q123 1 180 9Q97 8 16 18Z"/></svg></span></h2>
+   <p>Мы танцуем в Камне-на-Оби с&nbsp;2022&nbsp;года. Сейчас в&nbsp;студии больше 80&nbsp;ребят.</p>
+   <p>В зале разучиваем хип-хоп и&nbsp;афро, на&nbsp;баттлах импровизируем. А&nbsp;на&nbsp;отчётном концерте все группы встречаются на&nbsp;одной сцене.</p>
+   <a class="crew-feed" href="https://t.me/matrixkno" target="_blank" rel="noopener"><svg aria-hidden="true"><use href="#tg"/></svg>Репетиции и выступления</a>
+  </div>
+ </div>
+</section>
+<section id="schedule" aria-labelledby="schedule-title">
+ <div class="forest" aria-hidden="true"><i></i><i></i><i></i><i></i></div>
+ <div class="wrap timetable">
+ <div class="heading"><h2 id="schedule-title">Расписание<svg aria-hidden="true" viewBox="0 0 76 82"><path d="M6 48Q32 47 38 8Q37 46 61 48Q36 50 31 78Q32 50 6 48ZM54 17Q64 17 66 3Q65 17 75 18Q65 19 63 30Q63 18 54 17Z"/></svg></h2></div>
+ <div class="holiday"><span>Обычные часы занятий</span><button class="under" data-book data-holidays>Уточнить даты на каникулах</button></div>
+ <div class="filters" role="group" aria-label="Фильтр по дню недели"><button aria-pressed="true" data-day="0">Все дни</button><button data-day="1" aria-pressed="false">Пн</button><button data-day="2" aria-pressed="false">Вт</button><button data-day="3" aria-pressed="false">Ср</button><button data-day="4" aria-pressed="false">Чт</button><button data-day="5" aria-pressed="false">Пт</button></div>
+
+ <div class="table" aria-live="polite"></div>
+ <div class="help"><span>Не знаете, с чего начать?</span> <button class="under" data-book>Подобрать группу</button></div>
+ </div>
+</section>
+<section id="teacher" aria-labelledby="founder-name">
+ <div class="wrap founder">
+  <div class="byline">
+   <div class="role">Основатель и хореограф</div>
+   <h2 id="founder-name">Дарья <span>Важенина<svg aria-hidden="true" viewBox="0 0 305 23" preserveAspectRatio="none"><path d="M2 17Q136 -5 303 5Q179 4 46 22Q95 12 142 10L0 21Z"/></svg></span></h2>
+  </div>
+  <div class="portrait-story">
+  <div class="portrait">
+   <img class="founder-photo" src="img/daria.jpg" width="853" height="1280" loading="lazy" alt="Дарья Александровна Важенина">
+   <img class="ribbon" src="img/bow.webp" width="430" height="514" alt="" loading="lazy">
+  </div>
+   <blockquote><img class="snowman" src="img/snowman.webp" width="420" height="537" loading="lazy" alt="">«Я верю, что каждый<br>человек может танцевать»<svg aria-hidden="true" viewBox="0 0 56 52"><path d="M30 46C26 40 -8 19 6 8Q18 -2 28 20C40 -12 70 9 31 44L25 50M27 39C9 21 9 12 13 10M32 18Q44 -1 49 14"/></svg></blockquote>
+  </div>
+  <div class="profile">
+   <p>Дарья Александровна танцует больше <strong>10&nbsp;лет</strong>. В&nbsp;MATRIX она преподаёт <strong>хип-хоп, афро и&nbsp;перформанс</strong>.</p>
+   <p>В Камне-на-Оби Дарья организует баттлы, мастер-классы и&nbsp;танцевальные конкурсы.</p>
+   <button type="button" class="founder-book" data-book>
+    <img src="img/holiday-book.webp" width="1050" height="350" alt="">
+    <span>Записаться на занятие</span>
+   </button>
+  </div>
+ </div>
+</section>
+<section id="questions" aria-labelledby="prep-title">
+ <div class="wrap packing">
+  <div class="kit">
+   <h2 id="prep-title">Перед первым<br><span>занятием<svg viewBox="0 0 84 78" aria-hidden="true"><path d="M12 48Q24 38 40 9L43 32L76 23L51 44L69 66L39 55L21 74L24 52L4 48L29 37L41 6M51 44L64 34"/></svg></span></h2>
+   <div class="gear"><img src="img/bag.webp" alt="Красная спортивная сумка MATRIX, кроссовки и бутылка воды" width="1000" height="667" loading="lazy"></div>
+  </div>
+  <div class="notebook" role="group" aria-labelledby="list-title">
+   <h3 id="list-title">Что взять с собой?</h3>
+   <div id="pack-list">
+    <label><input type="checkbox" value="clothes"><span>Футболка и спортивные брюки</span></label>
+    <label><input type="checkbox" value="shoes"><span>Чистые сменные кроссовки</span></label>
+    <label><input type="checkbox" value="towel"><span>Небольшое полотенце</span></label>
+    <label><input type="checkbox" value="water"><span>Бутылка воды</span></label>
+   </div>
+   <div class="pack-foot">
+    <output id="pack-count" aria-live="polite">Собрано 0 из 4</output>
+    <button id="unpack" type="button" disabled><svg aria-hidden="true" viewBox="0 0 24 24"><path d="M3 4v6h6M3.3 10a9 9 0 1 1 1.2 7"/></svg>Сбросить</button>
+   </div>
+   <div class="packed-stamp" aria-hidden="true">Готово!</div>
+  </div>
+ </div>
+ <div class="wrap faq" id="answers">
+  <div class="ask">
+   <h3>Частые вопросы</h3>
+   <button class="ask-us" data-book data-inquiry="other">Задать свой вопрос<svg aria-hidden="true" viewBox="0 0 32 28"><path d="M2 23Q12 10 29 6M15 5L30 5L24 19"/></svg></button>
+  </div>
+  <div class="topics">
+   <div class="topic-nav" role="group" aria-label="Тема вопросов">
+    <button aria-pressed="true" aria-controls="group-faq">Группы</button>
+    <button aria-pressed="false" aria-controls="lesson-faq">В зале</button>
+    <button aria-pressed="false" aria-controls="visit-faq">Запись</button>
+   </div>
+   <div id="group-faq">
+    <details open><summary>Можно прийти без опыта?</summary>
+     <p>Да. Группа для начинающих занимается по&nbsp;вторникам и&nbsp;четвергам с&nbsp;18:30 до&nbsp;20:30. Если это время неудобно, напишите, в какие дни вы свободны.</p>
+     <button class="under" data-book="start">Записаться в группу для начинающих</button>
+    </details>
+    <details><summary>С какого возраста берёте ребят?</summary>
+     <p>В MATRIX можно начать с&nbsp;8&nbsp;лет. При записи укажите возраст ребёнка и расскажите, занимался ли он танцами раньше.</p>
+    </details>
+    <details><summary>Как выбрать группу, если уже танцевали?</summary>
+     <p>Напишите, какие стили пробовали и как долго занимались. Например, «Дочке 12&nbsp;лет, год ходила на хип-хоп, свободна по понедельникам и средам». Так педагогу будет проще подобрать группу.</p>
+     <button class="under" data-book data-inquiry="level">Подобрать группу</button>
+    </details>
+    <details><summary>Чем отличаются хип-хоп и афро?</summary>
+     <p>В хип-хопе много кача, шагов и игры с ритмом. В афро особенно заметно, как в одном движении сочетаются работа ног, плеч и корпуса. Посмотрите, как танцуют ребята на репетициях.</p>
+     <a class="under" href="https://t.me/matrixkno" target="_blank" rel="noopener">Посмотреть видео студии</a>
+    </details>
+   </div>
+   <div id="lesson-faq">
+    <details open><summary>Что надеть на тренировку?</summary>
+     <p>Подойдут футболка и спортивные брюки, в которых легко присесть и поднять руки. Зимой положите в сумку сухие носки и чистую обувь для зала. Если длинные волосы мешают, захватите резинку.</p>
+     <a class="under" href="#questions">Свериться со списком</a>
+    </details>
+    <details><summary>Сколько длится занятие?</summary>
+     <p>У младшей группы — час, у&nbsp;средней — полтора, у&nbsp;старшей и начинающей — два. Гимнастика длится 90&nbsp;минут во вторник и 80&nbsp;минут в пятницу.</p>
+     <a class="under" href="#schedule">Смотреть расписание</a>
+    </details>
+    <details><summary>Что делать, если ребёнок стесняется?</summary>
+     <p>Придите чуть раньше, чтобы познакомиться с педагогом до начала занятия. Если сложно сразу повторить всю связку, можно начать с шагов и постепенно добавить движения рук.</p>
+    </details>
+    <details><summary>Можно родителям остаться в зале?</summary>
+     <p>До поездки спросите у администратора, можно ли посмотреть первую тренировку и где удобнее дождаться ребёнка в вашем зале.</p>
+     <button class="under" data-book data-inquiry="parent">Спросить про присутствие родителей</button>
+    </details>
+   </div>
+   <div id="visit-faq">
+    <details open><summary>Сколько стоят занятия?</summary>
+     <p>Уточните у администратора цену первого занятия и абонемента. Заодно узнайте, сколько тренировок входит в абонемент и как долго он действует.</p>
+     <button class="under" data-book data-inquiry="price">Узнать стоимость</button>
+    </details>
+    <details><summary>Как понять, что нас записали?</summary>
+     <p>Отправьте заявку в Telegram или по СМС и дождитесь ответа студии с датой, временем и адресом. Если удобнее позвонить, номер студии — <a href="tel:+79339325920">+7&nbsp;933&nbsp;932-59-20</a>.</p>
+     <button class="under" data-book>Записаться на первое занятие</button>
+    </details>
+    <details><summary>В какой зал ехать и когда приходить?</summary>
+     <p>У студии три зала в Камне-на-Оби. Сверьте адрес с ответом администратора и оставьте 10–15&nbsp;минут, чтобы найти вход и переодеться.</p>
+     <button class="under" data-book data-inquiry="hall">Уточнить зал</button>
+     <a href="#contacts" class="under">Адреса на карте</a>
+    </details>
+    <details><summary>Будут ли занятия на каникулах?</summary>
+     <p>На сайте указаны обычные часы тренировок. На зимних каникулах расписание может измениться. Перед поездкой уточните у студии, когда занимается ваша группа.</p>
+     <button class="under" data-book data-holidays>Уточнить даты на каникулах</button>
+    </details>
+   </div>
+  </div>
+ </div>
+</section>
+</main>
+<footer class="dark" id="contacts">
+ <div class="wrap">
+ <div class="end"><div><div class="tag">
+  <svg class="contact-map" viewBox="0 0 52 46" aria-hidden="true">
+   <path d="M17 16 5 20Q4 31 2 42L17 37L33 43L49 38L47 16L40 18M17 16 16.8 37M33 34 33 43M39 32 43 31M7 35Q10 30 13 32M21 33Q24 35 27 33" />
+   <path class="marker" d="M29 32C27 28 17 18 17 12C16 5 22 1 29 1C36 1 41 6 40 13C39 19 32 28 29 32Z"/>
+   <path class="point" d="M33 12C33 18 24 18 24 12C24 6 33 6 33 12Z"/>
+   <path d="M9 10 5 7M14 6 12 2M45 9 50 6" />
+  </svg>Контакты</div><h2>До встречи<br>в зале!</h2>
+ <a class="number" href="tel:+79339325920">+7 933 932-59-20</a>
+ <div class="social"><a href="https://t.me/vazhen1999" target="_blank" rel="noopener">Telegram</a><a href="https://vk.com/matrix_kno" target="_blank" rel="noopener">ВКонтакте</a></div>
+ <button class="btn red" data-book>Записаться на занятие</button></div>
+ <div class="places"><h3>Залы в Камне-на-Оби</h3>
+ <a target="_blank" rel="noopener" href="https://yandex.ru/maps/?text=Камень-на-Оби%20Ленина%2027"><svg><use href="#pin"/></svg>Ленина, 27 · РДК<small>На карте</small></a>
+ <a target="_blank" rel="noopener" href="https://yandex.ru/maps/?text=Камень-на-Оби%20Красноармейская%2081Б"><svg><use href="#pin"/></svg>Красноармейская, 81Б<small>На карте</small></a>
+ <a target="_blank" rel="noopener" href="https://yandex.ru/maps/?text=Камень-на-Оби%20Молодёжная%2017"><svg><use href="#pin"/></svg>Молодёжная, 17<small>На карте</small></a>
+ <p>Перед первой тренировкой уточните зал у администратора.</p>
+ </div></div>
+ <div class="credit"><a class="brand" href="#top" aria-label="MATRIX — наверх"><svg aria-hidden="true" viewBox="26 47 126 83" xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink">
+   <defs><mask id="ink-foot" maskUnits="userSpaceOnUse" x="0" y="0" width="180" height="180" style="mask-type:luminance">
+    <image xlink:href="img/logo.jpg" x="0" y="0" width="180" height="180" style="filter:contrast(1.5)"/>
+   </mask></defs>
+   <rect x="0" y="0" width="180" height="180" fill="currentColor" mask="url(#ink-foot)"/>
+  </svg></a><span>© MATRIX Dance Studio, 2022–<span id="thisYear">2026</span></span><a href="#top">Наверх</a></div>
+ </div>
+</footer>
+<dialog id="book" aria-labelledby="modalHeading">
+ <div class="modal">
+  <div class="pass-head">
+   <button class="x" aria-label="Закрыть" autofocus><svg aria-hidden="true"><use href="#close"/></svg></button>
+   <div class="pass-logo">Matrix Dance Studio</div>
+   <h2 id="modalHeading">Запись на занятие</h2>
+   <svg class="swash" viewBox="0 0 165 12" aria-hidden="true"><path d="M1 11Q43 -1 163 2Q106 4 41 11L87 5Z"/></svg>
+  </div>
+  <div class="pass-main">
+   <div id="classChoice">
+    <label class="groupChoice">
+     <span class="caption">Группа</span>
+     <span class="selection" aria-hidden="true"><strong id="groupName"></strong><span id="classTime"></span><svg viewBox="0 0 20 20"><path d="m4 7 6 6 6-6"/></svg></span>
+     <select id="group" aria-label="Группа"><option value="">Помогите подобрать</option></select>
+    </label>
+    <div id="times" hidden>
+     <div id="dayLabel" class="caption">Удобный день</div>
+     <div id="slot" role="group" aria-labelledby="dayLabel"></div>
+    </div>
+   </div>
+   <p id="holidayQuestion" hidden>Узнайте у студии, в какие дни можно прийти на первую тренировку в каникулы.</p>
+   <details id="editor">
+    <summary><svg aria-hidden="true" viewBox="0 0 24 24"><path d="m5 14 12-12 5 5-12 12-7 2zM14 5l5 5M14 21h7"/></svg><span>Посмотреть и изменить заявку</span></summary>
+    <textarea id="message" rows="4" maxlength="600" aria-label="Текст сообщения" required></textarea>
+    <div class="draft"><button id="resetText">Вернуть исходный текст</button><button id="copyText"><svg aria-hidden="true"><use href="#copy"/></svg><span aria-live="polite">Скопировать</span></button></div>
+   </details>
+  </div>
+  <div class="pass-tear" aria-hidden="true"></div>
+  <div class="pass-send">
+   <p class="instruction" id="sendHint"></p>
+   <div class="options">
+    <a class="btn red" id="telegram" target="_blank" rel="noopener"><svg aria-hidden="true"><use href="#tg"/></svg>Написать Дарье</a>
+    <a id="sms" class="btn"><svg aria-hidden="true" viewBox="0 0 24 24"><path d="M5 18H4a2 2 0 0 1-2-2V6a2 2 0 0 1 2-2h16a2 2 0 0 1 2 2v10a2 2 0 0 1-2 2h-9l-6 4zM7 11h.3m4.5 0h.3m4.5 0h.3"/></svg>По СМС</a>
+   </div>
+   <a class="callLine" href="tel:+79339325920" aria-label="Позвонить в MATRIX, +7 933 932-59-20"><svg aria-hidden="true"><use href="#call"/></svg>+7 933 932-59-20</a>
+  </div>
+ </div>
+</dialog>
+<dialog id="photo" aria-label="Команда MATRIX на сцене">
+ <img src="img/team.jpg" alt="Общее фото команды MATRIX после выступления" width="1280" height="853">
+ <button type="button" aria-label="Закрыть фотографию" autofocus><svg aria-hidden="true"><use href="#close"/></svg></button>
+</dialog>
+</body></html>

@@ -1,3 +1,10 @@
-N¶œy¶œ’j,¶·œz{\jYejËEŠW¬¶¸§‚X§{X§š‡n•áb•ïË‰ºÚ¯/Ãz÷¥¢—«ü*&™©Ý.)ÞNŠ%³òân¶«Ëñkjg°¢¹,üü­†‰÷~¶¦{
-+“õ^®È¨žÏ÷÷ùboúr¶'ßßóŠ—â•êr–)Þ×Ž·ŠzÞiÜ"¶•ú)zyÚ™êéÁÖ¬~‘b•ïË‰ºÚ¯/Ãz÷¥¢—«ü*&™©Ý.)ÞNŠ%³òân¶«Ëñkjg°¢¹,üü­†‰÷~¶¦{
-+“õ^®È¨žÏ÷÷ùboúr¶'ßßóŠ—â•êr–)Þ×6Šz)z|âú
+<svg xmlns="http://www.w3.org/2000/svg" width="32" height="40" viewBox="0 0 32 40">
+ <defs>
+  <linearGradient id="wire"><stop stop-color="#25170b"/><stop offset=".18" stop-color="#ac773b"/><stop offset=".39" stop-color="#ffebbc"/><stop offset=".57" stop-color="#cb9552"/><stop offset="1" stop-color="#573412"/></linearGradient>
+  <linearGradient id="rise" x1="0" x2="0" y1="0" y2="1"><stop stop-color="#2c1e16"/><stop offset=".4" stop-color="#ffdaa3" stop-opacity=".3"/><stop offset=".8" stop-color="#ffddaa" stop-opacity="0"/><stop offset="1" stop-color="#321504" stop-opacity=".66"/></linearGradient>
+ </defs>
+ <circle cx="16" cy="29" r="6" fill="#dbcebe"/><circle cx="16" cy="28" r="5.6" fill="#351e14"/>
+ <path d="M22 29L24 15" stroke="#38271e" stroke-width="7" opacity=".19" stroke-linecap="round"/>
+ <path id="loop" d="M15 31C12 28 13 4 17 2Q23 -1 21 14H18L18 10L18 30Q17 32 15 31Z" fill="url(#wire)"/>
+ <use href="#loop" fill="url(#rise)" opacity=".55"/>
+</svg>
